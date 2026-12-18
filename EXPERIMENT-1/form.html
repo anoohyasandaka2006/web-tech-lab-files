@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Form</title>
+</head>
+<body>
+
+    <h1>Student Information Form</h1>
+
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student Details</legend>
+
+            <p>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </p>
+
+            <p>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </p>
+
+            <p>
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age" min="1" max="100" placeholder="Enter your age" required>
+            </p>
+
+            <p>
+                Gender:
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+            </p>
+
+            <p>
+                <label for="subject">Favourite Subject:</label>
+                <select id="subject" name="subject">
+                    <option value="web">Web Technologies</option>
+                    <option value="dsa">Data Structures</option>
+                    <option value="maths">Mathematics</option>
+                </select>
+            </p>
+
+            <p>
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>
+        </fieldset>
+    </form>
+
+</body>
+</html>
